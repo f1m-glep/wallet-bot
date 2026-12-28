@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>QR Scanner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/html5-qrcode"></script>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+    <h1>QR Scanner</h1>
+    <p>Наведите камеру на QR-код</p>
+
+    <div id="reader"></div>
+
+    <div id="result">
+        <h3>Результат сканирования</h3>
+        <p id="qr-text">Пока ничего не найдено</p>
+
+        <button id="copy">📋 Скопировать</button>
+        <button id="send">📤 Отправить боту</button>
+    </div>
+
+    <button id="start">📷 Включить камеру</button>
+
+    <script src="scanner.js"></script>
+</body>
+</html>
